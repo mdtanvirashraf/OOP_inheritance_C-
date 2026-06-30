@@ -1,4 +1,4 @@
-/// 1->Single inheritance :-> only 1 parentch and child ->class a{}; class b:a{};
+/// 1->Single inheritance :-> only 1 BASE class and DRIVE class ->class a{}; class b:type a{};
 
 #include <iostream>
 using namespace std;

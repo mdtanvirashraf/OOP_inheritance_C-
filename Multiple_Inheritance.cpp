@@ -1,4 +1,4 @@
-/// 3->Multiple inheritance :-> Two or more indivupall parentch class created a new class is called Multiple inheritance. -> class a{}; class b{}; class c:a,b{};
+/// 3->Multiple inheritance :-> Two or more indivupall BASE class created a new class is DRIVE Multiple inheritance. -> class a{}; class b{}; class c:type a,b{};
 
 #include <iostream>
 using namespace std;

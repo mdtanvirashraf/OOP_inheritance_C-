@@ -1,4 +1,6 @@
-/// 5->Hybrid inheritance :=> two type inheritance connected between one class is called hybrid inheritance. => example use 4 & 5 =>class a{}; class b{}; class c:a,b{};class d:c{}; class e:c{};
+/// 5->Hybrid inheritance :=> two type inheritance connected between one class is called hybrid inheritance. 
+///=> example use 4 & 5 
+///=>class a{}; class b{}; class c:a,b{};class d:c{}; class e:c{};
 
 /// Multiple inheritance & Hierarchical inheritance created a new Hybrid inheritance
 

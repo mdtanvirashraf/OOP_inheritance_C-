@@ -1,4 +1,4 @@
-/// 2->Multilevel inheritance :-> unlimited parentch, parentch_childe  and child ->class a{}; class b:a{};class c:b{};class d:c{}...;
+/// 2->Multilevel inheritance :->1 BASE class unlimited BASE_DRIVE class and 1 DRIVE class ->class a{}; class b:a{};class c:b{};class d:c{}...;
 
 #include <iostream>
 using namespace std;

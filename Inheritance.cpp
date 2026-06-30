@@ -1,7 +1,9 @@
 /// Inheritance :-> class shareing procurer created a new class is called inheritance.parentch class all member can accessible by child class
+
 /// 5 type of inheritance in c++
 /// 1->Single inheritance :-> only 1 parentch and child ->class a{}; class b:a{};
 /// 2->Multilevel inheritance :-> unlimited parentch, parentch_childe  and child ->class a{}; class b:a{};class c:b{};class d:c{}...;
+
 /// 3->Multiple inheritance :-> Two or more indivupall parentch class created a new class is called Multiple inheritance. -> class a{}; class b{}; class c:a,b{};
 /// 4->Hierarchical inheritance :-> 1 parentch but 2 or more children share parentch_member is called Hierarchical inheritance. =>class a{};class b:a{};class c:a{};...
 /// 5->Hybrid inheritance :=> two type inheritance connected between one class is called hybrid inheritance. => example use 4 & 5 =>class a{}; class b{}; class c:a,b{};class d:c{}; class e:c{};
